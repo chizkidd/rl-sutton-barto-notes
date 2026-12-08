@@ -580,7 +580,7 @@ $$\Rightarrow \text{total: } O\!\left(n \cdot (d + L)\right) \text{ for } n \tex
 **Two primary axes of the update space** (@fig-81, right):
 
 >$$\text{HORIZONTAL (L to R): sample backups} \xrightarrow{\text{width of update}} \text{full/expected backups}$$
->$$\text{VERTICAL (Top to Bottom): shallow backups} \xrightarrow{\text{depth/length of update}} \text{deep backups}$$
+>$$ \text{VERTICAL (Top to Bottom): deep backups} \xrightarrow{\text{depth/length of update}} \text{shallow backups} $$
 
 - As illustrated in the right panel of @fig-81, the tabular methods of Part I sit within a continuous multidimensional design space rather than isolated silos.
 - Three unifying principles underlie every algorithm covered in Part I:
