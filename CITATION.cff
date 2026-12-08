@@ -14,6 +14,8 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"  # optional: add your ORCID
 repository-code: "https://github.com/chizkidd/rl-sutton-barto-notes"
 url: "https://chizkidd.github.io/rl-sutton-barto-notes/"
+doi: "10.5281/zenodo.24976057"
+version: "2.0"
 keywords:
   - "reinforcement learning"
   - "study notes"

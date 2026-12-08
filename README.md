@@ -1,4 +1,5 @@
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=chizkidd.RL-Sutton-Barto-notes)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24976057.svg)](https://doi.org/10.5281/zenodo.24976057)
 
 # RL Notes — Sutton & Barto
 
@@ -102,7 +103,7 @@ RL-Sutton-Barto-notes/
 │   ├── build-epub-gallery.py    # Regenerates the EPUB figure list from the gallery grid
 │   ├── fix-epub.py              # Post-render repair of the EPUB for EPUBCheck
 │   ├── make-webp.py             # WebP copies of the figures for the gallery
-│   ├── make-figures.py          # Generates 8 original 300 dpi conceptual diagrams (Ch. 3–12)
+│   ├── make-figures.py          # Generates 23 original 300 dpi conceptual diagrams (Ch. 3–12)
 │   ├── make-fig-13-1.py         # Generates Figure 13.1 (Gaussian PDF) at 300 dpi
 │   └── freeze-anchors.py        # Freezes heading ids; fails if one is used twice
 ├── chapters/                    # One .qmd per chapter (13)
@@ -119,7 +120,7 @@ RL-Sutton-Barto-notes/
 │   ├── ch11-off-policy-methods-approximation.qmd
 │   ├── ch12-eligibility-traces.qmd
 │   └── ch13-policy-gradient-methods.qmd
-└── figures/                     # 9 programmatically generated PNGs + WebP gallery copies
+└── figures/                     # 24 programmatically generated PNGs + WebP gallery copies
     ├── SOURCES.md               # Every figure: file, chapter, number and caption
     ├── ch03-mdp-loop.png
     ├── ch06-td-backups.png
@@ -140,9 +141,11 @@ If you use these notes, please cite:
 
 ```bibtex
 @misc{obasi2026rlnotes,
-  author = {Obasi, Chizoba},
-  title  = {Reinforcement Learning: An Introduction — Personal Study Notes},
-  year   = {2026},
-  url    = {https://chizkidd.github.io/rl-sutton-barto-notes/}
+  author  = {Obasi, Chizoba},
+  title   = {Study Notes on Reinforcement Learning: An Introduction (2nd Ed.)},
+  year    = {2026},
+  version = {2.0},
+  doi     = {10.5281/zenodo.24976057},
+  url     = {https://doi.org/10.5281/zenodo.24976057}
 }
 ```
